@@ -15,6 +15,7 @@ Prochain skype vendredi soir 19h15
 ***
 
 Compte rendu du Skype du 10/01:
+
 Utilisation de :
 * Nodejs 
 * Mongodb 
