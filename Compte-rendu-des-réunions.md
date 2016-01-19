@@ -3,9 +3,13 @@ Kawaigame wiki!
 Compte rendu du Skype du 13/01:
 
 Utilisation du github:
+
 Création d'une issue par fonctionnalité 
+
 Puis création d'une branche portant le nom de l'issue.
+
 Lorsque l'issue est OK on peut faire une pull request et faire un merge sur la branche Master. 
+
 On ne fera jamais de commit sur la branche Master pour que cette branche fonctionne toujours.
 
 Faouzy va commiter le squelette côté nodejs puis mazen va commiter le squelette côté client.
