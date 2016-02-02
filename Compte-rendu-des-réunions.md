@@ -1,5 +1,30 @@
 Kawaigame wiki!
 
+Compte rendu du Skype du 31/01:
+
+Objectifs:
+Disposer d'une maquette mardi 09/02
+
+***
+
+Compte rendu du Skype du 24/01:
+
+Créer la classe Joueur -> Camille
+Créer le menu de pause -> Benjamin
+Créer le premier niveau -> Faouzy et Quentin
+
+***
+
+Compte rendu du Skype du 17/01:
+
+Modifier le prototype Jsbin pour améliorer la fluidité de l'animation.
+Créer la classe SpriteSheet -> Quentin
+Créer les menus -> Benjamin
+Créer l'éditeur de niveau -> Mazen
+Créer le tchat -> Faouzy
+ 
+***
+
 Compte rendu du Skype du 13/01:
 
 Utilisation du github:
