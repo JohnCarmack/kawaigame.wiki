@@ -1,5 +1,14 @@
 Kawaigame wiki!
 
+Compte rendu du Skype du 08/02:
+
+Objectifs:
+Transposition de la classe Joueur (JSBIN) à Joueur.js (C9.io) -> Benjamin, Quentin
+Finir lecteur de TiledMap -> Mazen, Faouzy, Camille
+Travaille sur update de joueur via Socket.io -> Faouzy, Camille
+
+Demo jouable le 09/02/2015
+***
 Compte rendu du Skype du 31/01:
 
 Objectifs:
