@@ -1,5 +1,13 @@
 Kawaigame wiki!
 
+Compte rendu du Skype du 15/02:
+Objectifs:
+Collisions et Ghost-> Mazen
+Mise en place des rooms -> Faouzy
+Corrections des bugs du spritesheet et changement de l'accueil-> Benjamin
+Inscription et connexion avec la base de données -> Quentin et Camille
+
+***
 Compte rendu du Skype du 08/02:
 
 Objectifs:
