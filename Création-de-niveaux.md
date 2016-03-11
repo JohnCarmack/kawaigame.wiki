@@ -1,4 +1,4 @@
-## L'editeur
+### L'editeur
 
 Pour réaliser les niveaux du jeu Kawaigame, nous avons utilisés **Tiled Map Editor**.
 
