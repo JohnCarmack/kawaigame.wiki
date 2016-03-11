@@ -1,1 +1,2 @@
-Welcome to the kawaigame wiki!
+## Welcome to the kawaigame wiki!
+
