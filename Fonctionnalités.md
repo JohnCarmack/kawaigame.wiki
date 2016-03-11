@@ -66,4 +66,4 @@ On testera les différentes versions au fur et à mesure et ce serait bien que d
 * Le nombre de places restantes dans les rooms
 * Un joueur peut à tout instant créer une partie
 * Les joueurs non connectés seront remplacés par des ghosts si il y en a (le principe des ghosts a été développé mais n'est pas utilisé dans cette logique)
-* Le jeu n'est pas responsif
+* Le jeu n'est pas responsif (travail trop important compte tenu de la durée du projet)
