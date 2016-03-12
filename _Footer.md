@@ -1,0 +1,1 @@
+![](https://github.com/JohnCarmack/kawaigame/blob/master/public/images/wiki/Image2.png)![](https://github.com/JohnCarmack/kawaigame/blob/master/public/images/wiki/Image3.png)
